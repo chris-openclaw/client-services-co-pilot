@@ -1,0 +1,17 @@
+{
+  "name": "client-services-co-pilot",
+  "version": "0.1.0",
+  "description": "Stay on top of every client without losing time to follow-ups and meeting prep. Adds two skills: Client Pulse (per-client digest of who's owed a touch and what's gone cold, with drafted follow-ups) and Meeting Prep (pre-meeting one-pager pulling recent mail, calendar, docs, and open project items). Tool-agnostic: works with any mail, calendar, docs, and project-tracker connectors via generic ~~ placeholders.",
+  "author": {
+    "name": "Chris"
+  },
+  "keywords": [
+    "consulting",
+    "client-management",
+    "follow-ups",
+    "meeting-prep",
+    "productivity",
+    "freelance"
+  ],
+  "license": "MIT"
+}

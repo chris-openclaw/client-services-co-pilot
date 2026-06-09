@@ -1,0 +1,18 @@
+{
+  "name": "client-services-co-pilot",
+  "version": "0.1.0",
+  "description": "Stay on top of every client without losing time to follow-ups and meeting prep. Two skills: Client Pulse and Meeting Prep.",
+  "type": "module",
+  "license": "MIT",
+  "openclaw": {
+    "kind": "skills",
+    "manifest": "./openclaw.plugin.json"
+  },
+  "keywords": [
+    "openclaw-plugin",
+    "consulting",
+    "client-management",
+    "follow-ups",
+    "meeting-prep"
+  ]
+}

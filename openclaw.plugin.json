@@ -1,0 +1,10 @@
+{
+  "id": "client-services-co-pilot",
+  "name": "Client Services Co-Pilot",
+  "description": "Stay on top of every client without losing time to follow-ups and meeting prep. Two skills: Client Pulse (per-client digest of who's owed a touch and what's gone cold, with drafted follow-ups) and Meeting Prep (pre-meeting one-pager pulling recent mail, calendar, docs, and open project items). Tool-agnostic via ~~ connector placeholders.",
+  "version": "0.1.0",
+  "skills": [
+    "./skills/client-pulse",
+    "./skills/meeting-prep"
+  ]
+}
